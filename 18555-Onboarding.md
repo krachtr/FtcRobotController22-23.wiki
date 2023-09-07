@@ -17,6 +17,7 @@ Recommended Order: 1. Intro to Parametric Feature- Based CAD, 2. Intro to Part D
 To Get the commercial robot parts library for FTC: Send an email from your email account registered with your onshape student account to FIRST@ptc.com stating that you want them to: “Please add this email to the FTC Onshape Folder so that the parts appear in the “My Onshape Folders” Tree.”
 
 _Creating a Android Studio Account_
+
 _Creating GitHub Account_
 1. Got to github.com
 2. Answer the questions as prompted
