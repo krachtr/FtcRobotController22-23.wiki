@@ -1,6 +1,6 @@
-## _**Robotics Meeting Minutes**_
+### _**Robotics Meeting Minutes**_
 
-**_08/30/2023_**
+##**_08/30/2023_**
 
 _Agenda_
 
@@ -36,7 +36,7 @@ _Minutes_
 
 
 
-_**09/06/2023**_
+##_**09/06/2023**_
 
 _Agenda_
 
