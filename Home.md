@@ -1,1 +1,1 @@
-Welcome to the FtcRobotController22-23 wiki!
+Welcome to the FTC Team 18555 wiki! Click on Pages on the left hand side to review different topics!
