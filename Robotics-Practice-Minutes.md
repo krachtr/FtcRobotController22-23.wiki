@@ -2,40 +2,6 @@
 ***
 # _**Robotics Meeting Minutes**_
 
-## **_08/30/2023_**
-
-_Agenda_
-
-→ Saturday 09/09/23 Kick Off
-
-→ Fundraising Plan
-
-→ League Play / Qualifier Plan
-
-→ Practice Times 
-
-→ Build Robot (Drive Chassis)
-
-→ Program Gamepad 
-
-_Minutes_
-*Tentative plan to meet Saturday September 9th from 1:30-4pm. Let Teresa know if that works for you. 
-
-*Qualifiers meet at the same time as March for Life. As a team, we need to decide when we want to meet for a qualifier. Talk/think about if you want to go to the March and get back to Teresa
-
-*Fundraising goal is $3000. Have $500 from 3M and Know Your Rights donating. Let Teresa know if you have any fundraising ideas or people to reach out to let Teresa know. 
-
-*Rest of the time spent building robot drive, learning to code, and calling sponsors (Called Wellington Security, Tony’s Appliance, Automotive Service C, and Leary Services, Emailed Knights, Laura Lee Burger and Lions Club)
-
-
-
-
-
-
-
-
-
-
 
 
 ## _**09/06/2023**_
@@ -86,3 +52,32 @@ Action Items
 *Kick of is this Saturday the 9th, we will be meeting at Unity from 1:30-4pm
 
 *Work on getting familiar with Android Studios and/or Onshape
+
+
+
+
+
+## **_08/30/2023_**
+
+_Agenda_
+
+→ Saturday 09/09/23 Kick Off
+
+→ Fundraising Plan
+
+→ League Play / Qualifier Plan
+
+→ Practice Times 
+
+→ Build Robot (Drive Chassis)
+
+→ Program Gamepad 
+
+_Minutes_
+*Tentative plan to meet Saturday September 9th from 1:30-4pm. Let Teresa know if that works for you. 
+
+*Qualifiers meet at the same time as March for Life. As a team, we need to decide when we want to meet for a qualifier. Talk/think about if you want to go to the March and get back to Teresa
+
+*Fundraising goal is $3000. Have $500 from 3M and Know Your Rights donating. Let Teresa know if you have any fundraising ideas or people to reach out to let Teresa know. 
+
+*Rest of the time spent building robot drive, learning to code, and calling sponsors (Called Wellington Security, Tony’s Appliance, Automotive Service C, and Leary Services, Emailed Knights, Laura Lee Burger and Lions Club)
