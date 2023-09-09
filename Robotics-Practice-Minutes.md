@@ -4,6 +4,49 @@
 
 
 
+## **_09/09/2023_**
+_Agenda_
+→ Watch Kick off Video
+
+→ Brainstorm Ideas
+
+→ Rule Clarifications
+
+_Minutes_
+
+* Rules → Scoring → Strategy → Design
+
+* Questions and answers we had from the video 
+
+--_How many pixels can a robot control?_
+
+--_Rules on pixel mosaic?_ A mosaics must be separated by white
+
+--_Suspension Rules, where can you be suspended?_
+
+--_Can we have a paper ball as the drone?_ No. Must have fuselage and wings and made out of standard printer paper
+
+--_Size of truss?_ 12” clear height (14” on side)
+
+--_How far do you need to reach to score high? And does touching the line count as scoring?_ From 29” up to 45”. And touching the line counts as scoring
+
+--_Score additional pixels in autonomous?_ Yes
+
+--_Does white count as a color?_ No not for a mosaic. You can score more mosaics of all the same color rather than different colors.
+
+--_Can we grab from any stack or staging area?_
+
+After doing Decision Stratagy Tool we decided our goals should be:
+1. Custom Element
+2. Camera/ detect custom
+3. Drive Chassis/ Navigate and correct
+4. Arm that Places
+5. Intake/ grabber
+6. And  7.  Shooter and Suspension 
+
+
+
+
 ## _**09/06/2023**_
 
 _Agenda_
