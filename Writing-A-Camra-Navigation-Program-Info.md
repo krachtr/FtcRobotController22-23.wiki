@@ -2,5 +2,5 @@
 
 * Updates for the program
   1. change the folder name and add a package line "package org.firstinspires.ftc.teamcode.FTCVuforiaDemoMaster;".
-  ‎2. in lines 55, 56, and 57 of Robot_OmniDrive Change the Moters name to the names of your configured Moters.
+  2. in lines 55, 56, and 57 of Robot_OmniDrive Change the Moters name to the names of your configured Moters.
   3. 
