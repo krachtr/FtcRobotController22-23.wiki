@@ -22,3 +22,6 @@ Game Manual Part 1
 
 Game Manual Part 2 
 * https://firstinspiresst01.blob.core.windows.net/first-in-show-ftc/game-manual-part-2-traditional.pdf
+
+Field Set Up Guide
+* https://firstinspiresst01.blob.core.windows.net/first-in-show-ftc/field-assembly-and-setup-guide.pdf
