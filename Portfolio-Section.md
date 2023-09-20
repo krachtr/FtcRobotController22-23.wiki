@@ -12,5 +12,7 @@ As time passes, we hope to continue to expand and physically grow as a team by g
 ## Fundraising
 
 +$500 3M
+
 +$100 Laura Burger
+
 +$500 Tony's Appliances  
