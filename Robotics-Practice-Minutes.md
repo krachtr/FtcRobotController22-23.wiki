@@ -4,6 +4,42 @@
 
 
 
+## **_09/20/2023_**
+
+_Agenda_
+→ What's New?
+
+→ Fundraising Ideas
+
+→ League Play / Qualifier Save the Date
+
+→ Brainstorm Ideas
+
+→ Work on designing
+
+
+_Minutes_
+* What's New? Iain drew a pixel grabber/intake system. Ben downloaded ad started working with Meep Meep and road runner. Joseph with help, built a Paper airplane launcher, uses a rubber band launcher which has stored power, is that legal? Joseph also worked with April Tag and recommends we use that on our custom element. Teresa got donation from tony’s appliances . Marie got on Github. Lilly got in to github and roadrunner and worked on java script
+
+* Remember to keep brainstorming Fundraising Ideas!
+
+* Save the date for October 13th! First meet, Krachts will be gone so we will need a sub coach
+
+* Questions:
+
+--_Can you control more than one pixel?_ 
+<GS05> States that a Robot may Control or Possess a maximum of two (2) Pixels and one (1) Drone at a time.
+
+--_Can you control more pixels on the board?_
+<GS05> part c section v states Pixels On the Backdrop are exempt from the Control/Possession limit.
+
+--_Can you throw/launch pixels?_
+<GS10> Pixels can not be propelled
+
+We are going to try and use last year's game elements and just add an april code 
+
+
+
 ## **_09/09/2023_**
 _Agenda_
 → Watch Kick off Video
