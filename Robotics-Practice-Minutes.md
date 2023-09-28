@@ -3,10 +3,40 @@
 # _**Robotics Meeting Minutes**_
 
 
+## **_09/27/2023_**
+
+_Agenda_
+
+→ What's New?
+
+→ Fundraising Ideas
+
+→ Coach available to chaperone october meet?
+
+→ Build Field
+
+→ Airplane Launcher
+
+→ Tune Chassis
+
+
+_Minutes_
+* What's New? **Iain** worked on the grabber, attached servos. **Marie** has theme of a website, description and figured out how it worked
+**Joseph** made a program with April tag, when a robot sees April tag it will drive up to it. Also made a basic program that tracks where we are. **Teresa** scheduled airplane contest for this Friday (09/29) during lunch
+
+* We figured out we cant have April tags on team prop
+
+* Marie thinks her dad will be able to help out on 10/13 but she needs to check to confirm 
+
+* Airplane contest on Friday 29th during lunch 
+* We will be Meeting for several hours on the afternoon/evening of October 7th. More details will follow but keep the evening clear. Note after that practice we will have to have a fully functioning robot so work on your own as much as you can
+
+
 
 ## **_09/20/2023_**
 
 _Agenda_
+
 → What's New?
 
 → Fundraising Ideas
