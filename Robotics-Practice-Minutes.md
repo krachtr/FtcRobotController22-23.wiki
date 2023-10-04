@@ -3,6 +3,32 @@
 # _**Robotics Meeting Minutes**_
 
 
+## **_10/04/2023_**
+
+_Agenda_
+
+→ What's New?
+
+→ Fundraising Ideas
+
+→ Saturday Plan 
+
+→ 10/13 Meet
+
+→ Build Field
+
+→ Airplane Launcher
+
+→ Tune Chassis
+
+Minutes
+
+* What's New? **Joseph** has worked on program . **Andrew** and **Monica** finished team prop. Team
+held paper airplane contest, will pick a plane on saturday
+
+* Built field 
+
+
 ## **_09/27/2023_**
 
 _Agenda_
