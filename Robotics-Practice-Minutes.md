@@ -209,10 +209,11 @@ _Agenda_
 → Program Gamepad 
 
 _Minutes_
-*Tentative plan to meet Saturday September 9th from 1:30-4pm. Let Teresa know if that works for you. 
 
-*Qualifiers meet at the same time as March for Life. As a team, we need to decide when we want to meet for a qualifier. Talk/think about if you want to go to the March and get back to Teresa
+* Tentative plan to meet Saturday September 9th from 1:30-4pm. Let Teresa know if that works for you. 
 
-*Fundraising goal is $3000. Have $500 from 3M and Know Your Rights donating. Let Teresa know if you have any fundraising ideas or people to reach out to let Teresa know. 
+* Qualifiers meet at the same time as March for Life. As a team, we need to decide when we want to meet for a qualifier. Talk/think about if you want to go to the March and get back to Teresa
 
-*Rest of the time spent building robot drive, learning to code, and calling sponsors (Called Wellington Security, Tony’s Appliance, Automotive Service C, and Leary Services, Emailed Knights, Laura Lee Burger and Lions Club)
+* Fundraising goal is $3000. Have $500 from 3M and Know Your Rights donating. Let Teresa know if you have any fundraising ideas or people to reach out to let Teresa know. 
+
+* Rest of the time spent building robot drive, learning to code, and calling sponsors (Called Wellington Security, Tony’s Appliance, Automotive Service C, and Leary Services, Emailed Knights, Laura Lee Burger and Lions Club)
