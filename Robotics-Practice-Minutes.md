@@ -3,6 +3,49 @@
 # _**Robotics Meeting Minutes**_
 
 
+## **_10/07/2023_**
+
+_Agenda
+
+→ 10/13 Meet
+
+→ Consent Forms
+
+→ Craft Sale Fundraiser
+
+→ Build Robot
+
+→ Make Meet Checklist/packing list
+
+→ Goal working robot by end of day
+
+→ 9-9:15 ~ Setup and organize 
+
+→ 9:15-10 ~ Sprint 1
+
+→ 10-10:15 ~ Break and organize
+
+→ 10:15-11 ~ Sprint 2
+
+→ 11-11:15 ~ Break Organize
+
+→ 11:15-12 ~ Sprint 3
+
+Minutes
+
+* We have a lot to get done today in order to have a working robot by the next  meet. Using the project management tactic of Sprints. A sprint is focusing on one task and one task alone for a set chunk of time. Even if the whole robot year is a marathon, today we are just sprinting
+* Sprint 1: Web cam
+* Webcam mount →Monica (back and height of the wall)
+* Webcam program →Joseph
+* Rule check/Check printer/ field inspection→ Teresa
+* Video Documentation → Marie
+* Release arm → Ben
+* Pusher →ivan
+* Auto drive  →
+* Drive tune →Aloniab 
+
+
+
 ## **_10/04/2023_**
 
 _Agenda_
