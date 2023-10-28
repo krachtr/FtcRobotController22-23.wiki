@@ -3,7 +3,7 @@
 # _**Robotics Meeting Minutes**_
 
 
-**_## 10/26/2023_**
+## **_10/26/2023_**
 
 _Agenda_
 
