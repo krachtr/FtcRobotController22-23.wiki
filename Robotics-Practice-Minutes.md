@@ -3,9 +3,34 @@
 # _**Robotics Meeting Minutes**_
 
 
+**_## 10/26/2023_**
+
+_Agenda_
+
+→ Meet Zero Recap
+
+→ Craft Sale Fundraiser
+
+→ Goals for Next meet
+
+
+_Minutes_
+
+* Paper Drone Rule clarification
+
+* Robot Updates
+
+* Make it shorter and smaller
+
+* It is hard to see when picking pixels up when they are not facing you so fix that 
+Find a way to get pixels in to are arm faster. If we score two more additional mosaics we would double our highest score
+
+* GOAL: have our autonomous place the two preloaded pixels on spike mark and backdrop.
+
+
 ## **_10/07/2023_**
 
-_Agenda
+_Agenda_
 
 → 10/13 Meet
 
@@ -31,7 +56,7 @@ _Agenda
 
 → 11:15-12 ~ Sprint 3
 
-Minutes
+_Minutes_
 
 * We have a lot to get done today in order to have a working robot by the next  meet. Using the project management tactic of Sprints. A sprint is focusing on one task and one task alone for a set chunk of time. Even if the whole robot year is a marathon, today we are just sprinting
 * Sprint 1: Web cam
