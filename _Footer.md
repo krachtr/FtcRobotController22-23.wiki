@@ -1,1 +1,0 @@
-here is the link the GitHub page about the April tag navigation "https://github.com/gearsincorg/FTCVuforiaDemo". There are YouTube videos attached Explaining the code.
