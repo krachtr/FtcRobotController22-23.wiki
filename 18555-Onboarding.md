@@ -4,6 +4,7 @@ _**New Robot Members**_
 3. Create GitHub account (See below)
 4. Wifi Password MMOTC Office: a1b2c3d4e5 (08/30/23)
 5. Registering to join the team (see below)
+6. Robot Website 192.168.43.1:8080
 
 _Creating a Student Onshape account (Last Edited 04/17/2023)_
 1. Go to: [Onshape](https://www.onshape.com/en/?utm_source=google&utm_medium=cpc&utm_campaign=Google_Search_NA&utm_term=onshape&gclid=CjwKCAjw__ihBhADEiwAXEazJsYuvTPPs-IwI8aZPp0v6PU82clC3dqqlFvKuXBBLqxyHVsiBqT5axoC24UQAvD_BwE)
