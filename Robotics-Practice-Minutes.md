@@ -3,6 +3,28 @@
 # _**Robotics Meeting Minutes**_
 
 
+## **_10/28/2023_**
+
+_Agenda_
+
+→ Program Autonomous
+
+→ Build intake/arm gripper
+
+→ Goals for Next meet
+
+
+_Minutes_
+
+* Paper Drone Rule clarification
+
+* Robot Updates: Make it shorter and smaller, It is hard to see when picking pixels up when they are not facing you so fix that, Find a way to get pixels in to are arm faster
+
+* If we score two more additional mosaics we would double our highest score
+
+* GOAL: have our autonomous place the two preloaded pixels on spike mark and backdrop.
+
+
 ## **_10/26/2023_**
 
 _Agenda_
