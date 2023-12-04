@@ -307,3 +307,8 @@ _Minutes_
 * Fundraising goal is $3000. Have $500 from 3M and Know Your Rights donating. Let Teresa know if you have any fundraising ideas or people to reach out to let Teresa know. 
 
 * Rest of the time spent building robot drive, learning to code, and calling sponsors (Called Wellington Security, Tony’s Appliance, Automotive Service C, and Leary Services, Emailed Knights, Laura Lee Burger and Lions Club)
+
+
+
+Figure out airplane problem during autonomous when hitting back drop
+
